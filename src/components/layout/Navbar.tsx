@@ -24,7 +24,7 @@ const Navbar = () => {
         <div className="flex items-center justify-between h-16">
           <Link to={user ? "/dashboard" : "/"} className="flex items-center gap-2">
             <Brain className="h-7 w-7 text-primary" />
-            <span className="text-lg font-bold text-gradient-primary">InterviewAI</span>
+            <span className="text-lg font-bold text-gradient-primary">MockForge</span>
           </Link>
 
           {/* Desktop */}
